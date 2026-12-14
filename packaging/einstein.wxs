@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Product Id="*" Name="Einstein Puzzle" Language="1033" Version="1.0.0.0"
+           Manufacturer="mumaguma" UpgradeCode="A7E0C2B1-6C4A-4E1A-9B5D-2F0E8C7A11D4">
+    <Package InstallerVersion="500" Compressed="yes" InstallScope="perMachine"/>
+    <MajorUpgrade DowngradeErrorMessage="A newer version of Einstein Puzzle is already installed."/>
+    <MediaTemplate EmbedCab="yes"/>
+    <Feature Id="ProductFeature" Title="Einstein Puzzle" Level="1">
+      <ComponentGroupRef Id="ProductComponents"/>
+    </Feature>
+  </Product>
+  <Fragment>
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="ProgramFiles64Folder">
+        <Directory Id="INSTALLFOLDER" Name="Einstein Puzzle"/>
+      </Directory>
+      <Directory Id="ProgramMenuFolder">
+        <Directory Id="ApplicationProgramsFolder" Name="Einstein Puzzle"/>
+      </Directory>
+    </Directory>
+  </Fragment>
+  <Fragment>
+    <ComponentGroup Id="ProductComponents" Directory="INSTALLFOLDER">
+      <Component Id="MainExecutable" Guid="B3D1E5A2-8F44-4C2A-9A11-6E0C4D8B22F1">
+        <File Id="EinsteinEXE" Source="$(var.EinsteinExe)" KeyPath="yes"/>
+        <Shortcut Id="StartMenuShortcut" Directory="ApplicationProgramsFolder"
+                  Name="Einstein Puzzle" WorkingDirectory="INSTALLFOLDER"/>
+      </Component>
+    </ComponentGroup>
+  </Fragment>
+</Wix>

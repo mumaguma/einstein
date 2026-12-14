@@ -1,0 +1,39 @@
+Einstein Puzzle
+Copyright (C) 2003-2005 Alexander Babichev, Flowix
+Copyright (C) 2026 mumaguma (https://github.com/mumaguma/einstein)
+
+Based on Einstein Puzzle 2.0 by Flowix.
+Licensed under GNU GPL version 2 or later. See LICENSE.
+Development assisted by Cursor and Grok.
+
+This program is built from the Einstein Puzzle 2.0 rules and generator
+(Copyright (C) 2003-2005 Alexander Babichev, Flowix), which were published
+under GPL-2.0-or-later. The original sources kept in original-src/ and
+original-resources/ are that work. This edition does not ship the original
+bitmap tiles or the original Flowix waveform audio.
+
+Third-party components linked or bundled with the program:
+
+- SDL 2, zlib license. Copyright (C) 1997-2024 Sam Lantinga.
+- SDL_ttf 2, zlib license. Copyright (C) 1997-2024 Sam Lantinga.
+- FreeType, FreeType License (FTL). Copyright of the FreeType authors.
+  Built without HarfBuzz, PNG, bzip2, and Brotli.
+- stb_image, public domain / MIT. Copyright (c) 2017 Sean Barrett.
+- Source Sans 3, SIL Open Font License 1.1.
+  Copyright 2010-2024 Adobe. Reserved Font Name "Source".
+  See third_party/SourceSans3-LICENSE.md.
+- The statically linked C++ runtime comes from the compiler.
+  GCC's runtime library exception applies when the binary is built with MinGW.
+  An MSVC build uses the static CRT (/MT) and does not require the
+  Visual C++ redistributable.
+
+Sounds, all under CC0:
+
+- click_003, maximize_008, and glass_006 from Interface Sounds by Kenney
+  (https://kenney.nl/assets/interface-sounds).
+- Cheer 1 short by jayfrosting
+  (https://freesound.org/people/jayfrosting/sounds/333405/),
+  lowered by 3 dB in the file that ships with the game.
+- Glass Breaking 1 from Superpowers: Western FPS 2D by Pixel-boy,
+  Sparklin Labs
+  (https://github.com/sparklinlabs/superpowers-asset-packs).
